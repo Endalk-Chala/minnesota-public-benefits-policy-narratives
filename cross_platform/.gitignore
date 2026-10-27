@@ -1,0 +1,12 @@
+secure_data/
+*.xlsx
+*.xls
+*.sqlite
+*.db
+.env
+.env.*
+*.session
+*token*
+*secret*
+__pycache__/
+.pytest_cache/
