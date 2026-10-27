@@ -35,3 +35,20 @@ Not all TikTok items have a YouTube equivalent; adding one YouTube row for every
 **No confirmed TikTok–YouTube pairs were available at toolkit creation.** The matching list is a research worklist, not a dataset of verified matches.
 
 Official API reference: https://developers.google.com/youtube/data/reference/rest/v3/search/list
+
+## Pilot web discovery: 27 October 2026
+
+Using the locally held 44-post Minnesota-daycare TikTok sample, a bounded external web search identified **nine URL-addressable YouTube video leads**, including the full-length December 26, 2025 creator source, December 29–30 newsroom responses, a January 7 commentary video, two January short-form candidates, and an April follow-up short-form candidate. **Three are short-form/Shorts candidates**, but actual YouTube Shorts classification and audiovisual equivalence require human review. No YouTube API key was available.
+
+**Important result:** **0 confirmed item-level TikTok-to-YouTube audiovisual matches**. The restricted TikTok URLs did not permit direct inspection, and the original TikTok tracker lacks caption/summary text. Three videos in the TikTok sample are by the same creator as the December 26 YouTube original, but **shared creator identity does not demonstrate that the video clips are identical**. One of the three TikTok creator posts predates the December 26 original YouTube release, strengthening the need for chronological screening.
+
+The nine public YouTube page links and search audit are in the locally exported, **not committed** research workbook: `Minnesota_Daycare_YouTube_Discovery_Pilot_2026-10-27.xlsx`. The repository stores method and code, not linkable per-person platform observations.
+
+For contextual verification, publicly indexed YouTube videos include the December 26 original `https://www.youtube.com/watch?v=r8AulCA1aOQ`, a December 29 KARE 11 state-response report `https://www.youtube.com/watch?v=uBgjxJFynDI`, and a December 30 KARE 11 center visit `https://www.youtube.com/watch?v=4oqtRIMJXbw`. Treat creator allegations as claims, not findings of established fraud. Records located through third-party indexing are candidates pending on-platform recheck and permissioned institutional review.
+
+### Next sampling steps
+
+1. Conduct a first human audiovisual review of the three TikTok posts by the original source creator; compare visual scene, spoken content, and on-screen text against the indexed long-form YouTube source and explicit YouTube excerpts.
+2. Re-run the historical initial-wave queries with the official YouTube API when authorized and configured, then include corrections, rebuttals, investigative journalism and later waves as separate strata.
+3. Record sample inclusion, unavailable links and exposure/ranking constraints. Short duration or `#shorts` alone does not guarantee the actual platform format.
+4. Keep the original 83 TikTok rows immutable; record only verified item-level relationships in the matching crosswalk, allowing one-to-many relationships.
