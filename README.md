@@ -49,3 +49,7 @@ The curriculum will focus on source evaluation, verification, translated and for
 ## Current stage
 
 The project is currently in an exploratory and infrastructure-building phase. Immediate work includes identifying relevant creators, channels, narratives, community information spaces, policy events, data-access possibilities, and an initial pilot sampling frame.
+
+## Cross-platform collection pilot (October 2026)
+
+Research protocol, official YouTube Data API metadata collector, manual public-link intake, documented search queries and Git privacy rules are in [cross_platform/](cross_platform/README.md). The manually collected TikTok workbook and identifying observations are kept **out of GitHub** pending privacy and ethics review.
