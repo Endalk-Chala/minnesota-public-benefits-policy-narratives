@@ -135,7 +135,6 @@ def main():
         if vid not in old:old[vid]=r;added+=1
         else:
             for k in ("matched_queries","search_modes"):
-                old[k] if False else None
                 old[vid][k]=" | ".join(sorted(set(filter(None,(old[vid].get(k,"")+" | "+r[k]).split(" | ")))))
             for k in ("live_origin","live_state","actual_start","actual_end","format_candidate","shorts_status"):
                 if r.get(k):old[vid][k]=r[k]
