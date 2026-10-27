@@ -52,3 +52,20 @@ For contextual verification, publicly indexed YouTube videos include the Decembe
 2. Re-run the historical initial-wave queries with the official YouTube API when authorized and configured, then include corrections, rebuttals, investigative journalism and later waves as separate strata.
 3. Record sample inclusion, unavailable links and exposure/ranking constraints. Short duration or `#shorts` alone does not guarantee the actual platform format.
 4. Keep the original 83 TikTok rows immutable; record only verified item-level relationships in the matching crosswalk, allowing one-to-many relationships.
+
+
+## Indexed YouTube expansion: 27 October 2026 (second pass)
+
+A second bounded, **web-indexed** discovery pass added **12 distinct YouTube watch-page IDs** to the nine recorded in the first pilot, for **21 unique YouTube video IDs**. The expanded local-only workbook `Minnesota_Daycare_YouTube_Expanded_Dataset_2026-10-27.xlsx` retains all 83 original TikTok records (44 daycare), the previous nine video leads, updated cross-platform intake, provisional channel/role data, a per-video metadata-review queue, and expanded discovery notes. **The workbook and individual linked post identifiers are not committed to GitHub.**
+
+The indexed discovery pass deliberately searched for multiple roles: creator and political commentary, licensed daycare provider responses, local/national reporting, public agency statements, challenges/counterspeech, and comedic/animated depictions. Twelve indexed watch pages identify the corresponding video, channel and publication date, but the videos were **not audiovisually screened**. There are **four possible short-form/Shorts leads**, not four verified Shorts. One politically themed candidate, YT-020, has a direct video page but only *secondary* topical corroboration and must be screened for relevance before final inclusion.
+
+**Current evidence level:**
+- 21 metadata-based YouTube video leads, not a representative sample, an API census, or fully coded items.
+- 0 verified audiovisual matches to TikTok posts; source re-use and newsroom cross-syndication must be manually evaluated.
+- Indexed engagement counts for 12 new leads have no standardized measurement timestamp; they cannot be compared as contemporaneous rates or aggregated as a reliable platform reach estimate.
+- Some results report allegations about fraud; no finding of wrongdoing is inferred merely from a claim, video title or narrator.
+- Satire or animation must be classified separately from documentation of real-world events.
+- Direct identifiers and URLs stay in secure working materials rather than the repository.
+
+**Next step:** run bounded official YouTube Data API sampling once configured, screen and classify each video, validate Shorts format, and report selection/ranking and temporal window limitations. See `cross_platform/collect_youtube.py` and the sample query file.
