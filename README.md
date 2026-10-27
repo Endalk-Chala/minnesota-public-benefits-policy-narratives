@@ -53,3 +53,7 @@ The project is currently in an exploratory and infrastructure-building phase. Im
 ## Cross-platform collection pilot (October 2026)
 
 Research protocol, official YouTube Data API metadata collector, manual public-link intake, documented search queries and Git privacy rules are in [cross_platform/](cross_platform/README.md). The manually collected TikTok workbook and identifying observations are kept **out of GitHub** pending privacy and ethics review.
+
+## All-format YouTube expansion (October 2026)
+
+The research study now includes normal YouTube uploads, short-duration candidates, current live streams, archived livestreams, and segment-level coding for long broadcasts. See [all-format research design](cross_platform/all_format_design_2026-10-27.md), [metadata collector](cross_platform/collect_youtube_all_formats.py), and [bounded search queries](cross_platform/queries_all_formats.csv). The original 31 YouTube leads and 83 TikTok records remain in secure local research files, **not** this repository. Metadata collection requires a locally configured YouTube API key and has not been run here.
