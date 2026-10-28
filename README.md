@@ -61,3 +61,7 @@ The research study now includes normal YouTube uploads, short-duration candidate
 ## Telegram discovery and permitted research intake (October 2026)
 
 The cross-platform pilot now has a separate Telegram discovery and consent/permission-gated intake framework. See [Telegram research protocol](cross_platform/telegram_research_protocol_2026-10-27.md) and [offline intake validator](cross_platform/telegram_public_intake.py). Eight search-indexed public channel-page leads were identified, **not** eight verified posts; no private messages, channel histories or raw data were harvested. Identifying research materials remain in a local working workbook, outside GitHub. Telegram's platform terms limit automated content aggregation.
+
+## Five-anchor narrative pathway pilot (October 2026)
+
+An evidence-graded pilot reconstructed five selected video/clip anchors, 14 documentary evidence nodes and 12 proposed relationships; see the [pilot report](cross_platform/five_anchor_deep_trace_pilot_2026-10-27.md). Two **publicly indexed** Telegram message leads explicitly credited the original video creator; no direct Telegram–TikTok–YouTube audiovisual repost has yet been verified. The item-level Excel workbook stays off GitHub in secure working storage.
