@@ -57,3 +57,7 @@ Research protocol, official YouTube Data API metadata collector, manual public-l
 ## All-format YouTube expansion (October 2026)
 
 The research study now includes normal YouTube uploads, short-duration candidates, current live streams, archived livestreams, and segment-level coding for long broadcasts. See [all-format research design](cross_platform/all_format_design_2026-10-27.md), [metadata collector](cross_platform/collect_youtube_all_formats.py), and [bounded search queries](cross_platform/queries_all_formats.csv). The original 31 YouTube leads and 83 TikTok records remain in secure local research files, **not** this repository. Metadata collection requires a locally configured YouTube API key and has not been run here.
+
+## Telegram discovery and permitted research intake (October 2026)
+
+The cross-platform pilot now has a separate Telegram discovery and consent/permission-gated intake framework. See [Telegram research protocol](cross_platform/telegram_research_protocol_2026-10-27.md) and [offline intake validator](cross_platform/telegram_public_intake.py). Eight search-indexed public channel-page leads were identified, **not** eight verified posts; no private messages, channel histories or raw data were harvested. Identifying research materials remain in a local working workbook, outside GitHub. Telegram's platform terms limit automated content aggregation.
