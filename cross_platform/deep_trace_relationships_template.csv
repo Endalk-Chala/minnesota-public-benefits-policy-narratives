@@ -1,0 +1,1 @@
+relationship_id,source_platform,source_artifact_private_id,target_platform,target_artifact_private_id,relation_type,evidence_grade,source_observed_utc,target_observed_utc,language_shift,frame_shift,evidence_note_secure,coder_1,coder_2,adjudicated,causality_claim
